@@ -1,0 +1,911 @@
+{
+  "模块一·架构与核心概念": [
+    {
+      "query": "RabbitMQ 架构 Exchange Queue Binding 原理",
+      "items": [
+        {
+          "title": "新来个技术总监,把 RabbitMQ 讲的那叫一个透彻,佩服!  - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/554203671?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 576,
+          "comments": 13,
+          "author": "楼仔",
+          "excerpt": "/**\n * Declare an exchange.\n * @see com.rabbitmq.client.AMQP.Exchange.Declare\n * @see com.rabbitmq.client.AMQP.Exchange."
+        },
+        {
+          "title": "理解 RabbitMQ Exchange - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/37198933?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 118,
+          "comments": 13,
+          "author": "张琼芳",
+          "excerpt": "・Producer：消息生产者，即投递消息的程序。\n・Broker：消息队列服务器实体。\n ・Exchange：消息交换机，它指定消息按什么规则，路由到哪个队列。\n ・Binding：绑定，它的作用就是把 Exchange 和 Queue "
+        },
+        {
+          "title": "图解RabbitMQ - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/48779080?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 105,
+          "comments": 13,
+          "author": "Doing",
+          "excerpt": "消息队列可以实现流量削峰、降低系统耦合度、提高系统性能等。\nRabbitMQ是一个实现了AMQP协议（Advanced Message Queue Protocol）的消息队列。\nRabbitMQ中的概念\n・producer： produc"
+        },
+        {
+          "title": "深入解读 RabbitMQ 高可用架构与设计原理 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/1926312156497938311?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 30,
+          "comments": 0,
+          "author": "玩AI的老运维",
+          "excerpt": "在现代分布式系统架构中，消息队列扮演着至关重要的角色。作为一款历史悠久、成熟稳定的消息中间件，RabbitMQ 被广泛应用于金融、电商、通信等业务场景中。但很多人在用它的时候，也踩了不少坑，尤其在高可用架构设计上存在不少误区。\n今天就围绕以"
+        },
+        {
+          "title": "RabbitMQ 从原理到实战—golang版本 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/716010065?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 15,
+          "comments": 1,
+          "author": "小张的编程旅途",
+          "excerpt": "2.1 简介\nRabbitMQ是由erlang语言开发，基于AMQP（Advanced Message Queue 高级消息队列协议）协议实现的消息队列，它是一种应用程序之间的通信方法，消息队列在分布式系统开发中应用非常广泛。\n特点：\n・基"
+        },
+        {
+          "title": "分布式消息队列-RabbitMQ 面试题汇总 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2011810030740054850?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 5,
+          "comments": 0,
+          "author": "IT二叔",
+          "excerpt": "RabbitMQ 面试题汇总\n一、基础概念与架构（15题）\n1. RabbitMQ基于哪种协议实现？核心组件有哪些？\nRabbitMQ基于 AMQP（Advanced Message Queuing Protocol，高级消息队列协议） 实"
+        },
+        {
+          "title": "消息中间件:主流技术选型报告 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2031857497217165290?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 4,
+          "comments": 0,
+          "author": "xnliu",
+          "excerpt": "6. 全面技术对比\n6.1 核心架构对比\n属性/指标\tIBM MQ\tRabbitMQ\tKafka\tPulsar\n诞生年份\t1993\t2007\t2011\t2016（开源）\n主要维护方\tIBM\tBroadcom（VMware）\tApache /"
+        },
+        {
+          "title": "【消息队列-7】RabbitMQ-概述 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2094389761008059841?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 0,
+          "comments": 0,
+          "author": "冰河",
+          "excerpt": "・生产者（producer）：创建消息，发布到代理服务器（Message Broker）。\n・消费者（consumer）：连接到代理服务器，并订阅到队列（queue）上，代理服务器会将消息发送给监听该队列的消费者；同一个队列允许多个消费者同"
+        }
+      ]
+    },
+    {
+      "query": "RabbitMQ 与 Kafka RocketMQ 区别 选型",
+      "items": [
+        {
+          "title": "消息队列原理和选型:Kafka、RocketMQ 、RabbitMQ 和 ActiveMQ - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2084320588311614057?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 6,
+          "comments": 0,
+          "author": "CRUD",
+          "excerpt": "・高吞吐、低延迟：Kafka 最大的特点就是收发消息非常快，Kafka 每秒可以处理几十万条消息，它的最低延迟只有几毫秒；\n・高伸缩性：每个主题（topic）包含多个分区（partition），主题中的分区可以分布在不同的主机（broker"
+        },
+        {
+          "title": "4 种消息队列,如何选型? - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2070623941807313375?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 5,
+          "comments": 0,
+          "author": "CRUD",
+          "excerpt": "这篇文章，主要讲述 Kafka、RabbitMQ、RocketMQ 和 ActiveMQ 这 4 种消息队列的异同，无论是面试，还是用于技术选型，都有非常强的参考价值。\n不 BB，上文章目录：\n01 消息队列基础\n1.1 什么是消息队列？\n"
+        },
+        {
+          "title": "RabbitMQ、Kafka、RocketMQ 三选一?这篇把消息队列选型彻底讲透了 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2088633794764992989?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 2,
+          "comments": 0,
+          "author": "Li鱼鱼",
+          "excerpt": "1.生产端确认机制：RabbitMQ 的 Confirm 回调、Kafka 的 acks=all、RocketMQ 的同步发送，确保消息真的到了 Broker。\n2.Broker 持久化 + 多副本：Kafka 多副本同步、RocketMQ"
+        },
+        {
+          "title": "消息队列的使用场景是怎样的? - 知乎",
+          "url": "https://www.zhihu.com/question/34243607/answer/2084327510704120077?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 2,
+          "comments": 0,
+          "author": "程序员小富",
+          "excerpt": "队列在这里起的作用就是个蓄水池。上游来的水再猛，下游按自己的节奏放水就行\n解耦这件事，项目做大了才体会深\n一开始系统小，订单模块要通知库存模块扣库存，直接 RPC 调用或者 HTTP 请求就搞定了。后来业务发展，下单成功之后还要通知物流系统"
+        },
+        {
+          "title": "【消息队列】 如何选型?Kafka、RabbitMQ、RocketMQ、ActiveMQ - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2091182021578056142?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 1,
+          "comments": 0,
+          "author": "CRUD",
+          "excerpt": "・消息顺序：发送到队列的消息，消费时是否可以保证消费的顺序，比如A先下单，B后下单，应该是A先去扣库存，B再去扣，顺序不能反。\n・消息路由：根据路由规则，只订阅匹配路由规则的消息，比如有A/B两者规则的消息，消费者可以只订阅A消息，B消息不"
+        },
+        {
+          "title": "消息队列:从选型到原理,一文带你全部掌握! - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2091177782076240094?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 1,
+          "comments": 0,
+          "author": "CRUD",
+          "excerpt": "・消息顺序：发送到队列的消息，消费时是否可以保证消费的顺序，比如A先下单，B后下单，应该是A先去扣库存，B再去扣，顺序不能反。\n・消息路由：根据路由规则，只订阅匹配路由规则的消息，比如有A/B两者规则的消息，消费者可以只订阅A消息，B消息不"
+        },
+        {
+          "title": "Kafka、RabbitMQ、RocketMQ 之间的区别是什么 ? - 知乎",
+          "url": "https://www.zhihu.com/question/275090117/answer/2109643647633433963?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 0,
+          "comments": 1,
+          "author": "程序员小富",
+          "excerpt": "消息到了 Queue 之后 broker 主动推给消费者，消费者不需要自己轮询拉取。这在消息量不大但对实时性要求高的场景下很合适，消息到了几乎立刻就能被处理。\n单节点吞吐量在万级到十万级 msg/s，比 Kafka 低一个量级。Erlang"
+        },
+        {
+          "title": "【消息队列-18】对比与选型 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2094390889045026398?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 0,
+          "comments": 0,
+          "author": "冰河",
+          "excerpt": "事务本身是一个并不陌生的词汇，事务是由事务开始（Begin Transaction）和事务结束（End Transaction）之间执行的全体操作组成。支持事务的消息中间件并不在少数，Kafka 和 RabbitMQ 都支持，不过此两者的事"
+        }
+      ]
+    }
+  ],
+  "模块二·消息分发模式": [
+    {
+      "query": "RabbitMQ 工作模式 direct fanout topic 路由",
+      "items": [
+        {
+          "title": "消息中间件:主流技术选型报告 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2031857497217165290?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 4,
+          "comments": 0,
+          "author": "xnliu",
+          "excerpt": "3. RabbitMQ\nRabbitMQ 由 Rabbit Technologies（后被 VMware/Pivotal/Broadcom 收购）于 2007 年开源，基于 Erlang/OTP 构建，是实现 AMQP 0-9-1 协议最广"
+        },
+        {
+          "title": "RabbitMQ 从入门到实战:三天掌握消息队列核心与应用 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2064666103977193853?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 2,
+          "comments": 0,
+          "author": "Zguigo",
+          "excerpt": "Direct 交换机根据消息的路由键精确匹配，只转发给路由键匹配的队列。\n适合场景：按消息类型分流，错误日志和普通日志分开处理。\n5. 主题模式（Topic）\n一个生产者，一个 Topic 交换机，多个队列。\n生产者 → Topic交换机 "
+        },
+        {
+          "title": "RabbitMQ 完全指南 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/1981475825770590886?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 2,
+          "comments": 0,
+          "author": "jia",
+          "excerpt": "4.2 消息投递流程\n4.2.1 发送消息流程\n1. 创建连接\n   Client ──TCP Handshake──> RabbitMQ\n      ├─ AMQP 协议握手\n      ├─ 认证（用户名/密码）\n      └─ 虚拟"
+        },
+        {
+          "title": "RabbitMQ 五种工作模型详解:从一条消息的去向,到实际业务中的选型 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2109240384870269932?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 1,
+          "comments": 0,
+          "author": "懒惰的毛先生",
+          "excerpt": "这里的“段”由点号分隔。不是正则表达式，也不是任意字符匹配。[6]\n2. 把边界情况看明白\n绑定键\t路由键\t是否匹配\t原因\norder.*\torder.created\t是\t星号匹配一段\norder.*\torder.refund.succes"
+        },
+        {
+          "title": "【消息队列】原理初探之RabbitMQ - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2091182896447071670?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 1,
+          "comments": 0,
+          "author": "CRUD",
+          "excerpt": "RabbitMQ是使用Erlang语言来编写的，并且RabbitMQ是基于AMQP协议的。Erlang语言在数据交互方面性能优秀，有着和原生Socket一样的延迟，这也是RabbitMQ高性能的原因所在。可谓“人如其名”，RabbitMQ像"
+        },
+        {
+          "title": "RabbitMQ:全面知识点汇总与实践指南 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2071553832702818299?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 1,
+          "comments": 0,
+          "author": "知乎用户uz7Tox",
+          "excerpt": "RabbitMQ 是基于 AMQP 高级消息队列协议的消息队列技术。\n特点：它通过发布/订阅模型，实现了服务间的高度解耦。因为消费者不需要确保提供者的存在。\n作用：服务间异步通信；顺序消费；定时任务；请求削峰；\n1、AMQP协议定义\nAMQ"
+        },
+        {
+          "title": "【消息队列-7】RabbitMQ-概述 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2094389761008059841?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 0,
+          "comments": 0,
+          "author": "冰河",
+          "excerpt": "・生产者（producer）：创建消息，发布到代理服务器（Message Broker）。\n・消费者（consumer）：连接到代理服务器，并订阅到队列（queue）上，代理服务器会将消息发送给监听该队列的消费者；同一个队列允许多个消费者同"
+        },
+        {
+          "title": "Spring Boot 集成 RabbitMQ:从入门到原理,一篇讲透 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2022688345382200005?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 0,
+          "comments": 1,
+          "author": "不肯糊涂",
+          "excerpt": "接收生产者发来的消息，按交换机和绑定规则把消息路由到队列，再把队列里的消息投递给消费者。 RabbitMQ 官方对 publisher、exchange、queue、consumer 的定义都围绕这条主线展开。\n如果你把它想象成“快递系统”"
+        }
+      ]
+    },
+    {
+      "query": "RabbitMQ 交换机类型 区别",
+      "items": [
+        {
+          "title": "深入剖析RabbitMQ:原理、场景与实战攻略 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/18247786668?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 21,
+          "comments": 0,
+          "author": "Loong",
+          "excerpt": "三、工作机制大揭秘\n（一）核心组件深度解析\n在 RabbitMQ 的世界里，有几个关键的角色，它们各司其职，共同构建起了一个高效的消息通信网络。\n生产者（Producer）：简单来说，生产者就是消息的发送方 ，它负责创建消息，并将消息发送到"
+        },
+        {
+          "title": "RabbitMQ基础知识与Spring Boot 3.x集成案例 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2049246275938399688?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 4,
+          "comments": 0,
+          "author": "学习使我快乐",
+          "excerpt": "从消息队列到RabbitMQ核心价值解析\n在微服务架构中，传统的同步调用如同\"手拉手传球\"——一个服务宕机导致整条链路崩溃。而消息队列通过\"存储转发\"模式，让生产者和消费者解耦成\"邮局寄信\"的异步通信。RabbitMQ作为其中的佼佼者，最核"
+        },
+        {
+          "title": "Java RabbitMQ 实战指南:从交换机、队列到可靠消息处理 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2057757175368397178?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 2,
+          "comments": 0,
+          "author": "唐青枫",
+          "excerpt": "生产者\n  |\n  v\nRabbitMQ\n  |\n  v\n消费者\n更完整一点：\nProducer\n  |\n  v\nExchange\n  |\n  v\nQueue\n  |\n  v\nConsumer\n一句话概括：\nRabbitMQ 负责接收消息、"
+        },
+        {
+          "title": "【消息队列】原理初探之RabbitMQ - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2091182896447071670?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 1,
+          "comments": 0,
+          "author": "CRUD",
+          "excerpt": "RabbitMQ是使用Erlang语言来编写的，并且RabbitMQ是基于AMQP协议的。Erlang语言在数据交互方面性能优秀，有着和原生Socket一样的延迟，这也是RabbitMQ高性能的原因所在。可谓“人如其名”，RabbitMQ像"
+        },
+        {
+          "title": "RabbitMQ 五种工作模型详解:从一条消息的去向,到实际业务中的选型 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2109240384870269932?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 1,
+          "comments": 0,
+          "author": "懒惰的毛先生",
+          "excerpt": "RabbitMQ 五种工作模型详解：从一条消息的去向，到实际业务中的选型\n很多人第一次学习 RabbitMQ，都会记住五个名字：简单模式、工作队列、发布/订阅、路由模式、主题模式。\n但真正写业务时，问题往往不是“名字记不住”，而是：\n・给一"
+        },
+        {
+          "title": "认识kafka - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/677281073?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 1,
+          "comments": 0,
+          "author": "Remix Absence",
+          "excerpt": "AMQP(Advanced Message Queuing Protocol) 高级消息队列协议：高级消息队列协议。它是应用层协议的一个开放标准，为面向消息的中间件设计，基于此协议的客户端与消息中间件可传递消息，并不受产品、开发语言等条件的"
+        },
+        {
+          "title": "SpringBoot整合Rabbitmq:超详细(包括docker配置Rabbitmq的详细过程) - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/1923350648050656923?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 0,
+          "comments": 0,
+          "author": "kaiven.chang",
+          "excerpt": "・创建消费者MQReceiver\n@Service\n@Slf4j\npublic class MQReceiver {\n    \n    //方法：接收消息\n    @RabbitListener(queues = \"queue\")\n    "
+        },
+        {
+          "title": "RabbitMq的从无到有的认识 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2101622811169243530?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 0,
+          "comments": 0,
+          "author": "849",
+          "excerpt": "生产者：\n使用topic类型的Exchange，发送消息的routing key有3种： \n`item.insert`、`item.update`、`item.delete`：\n\nimport com.rabbitmq.client.Bui"
+        }
+      ]
+    }
+  ],
+  "模块三·消息可靠性": [
+    {
+      "query": "RabbitMQ 消息不丢失 confirm ack 持久化",
+      "items": [
+        {
+          "title": "消息队列漫谈:为什么要使用消息队列? - 知乎",
+          "url": "https://www.zhihu.com/question/628125500/answer/1984679438215043065?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 5,
+          "comments": 0,
+          "author": "程序员鱼皮",
+          "excerpt": "如果主节点挂了，Raft 会自动选举新的主节点，实现故障转移，用户毫无感知。\n如果数据量太大，单个队列存不下，可以使用 Sharding 插件创建 分片队列，把消息分散到多个节点。不过 RabbitMQ 并不擅长这个场景，建议使用 Kafk"
+        },
+        {
+          "title": "分布式消息队列-RabbitMQ 面试题汇总 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2011810030740054850?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 5,
+          "comments": 0,
+          "author": "IT二叔",
+          "excerpt": "properties = pika.BasicProperties(expiration=\"60000\")  # 60秒\n・队列设置TTL：\nrabbitmqctl set_policy TTL \"^ttl-queue$\" '{\"messa"
+        },
+        {
+          "title": "RabbitMQ基础知识与Spring Boot 3.x集成案例 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2049246275938399688?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 4,
+          "comments": 0,
+          "author": "学习使我快乐",
+          "excerpt": "1.修改默认端口：5672和15672是众所周知的端口，生产环境应修改为非标准端口（如56720、156720），降低被扫描风险。\n2.禁用guest用户：即使修改密码，guest用户仍可能被暴力破解，建议直接删除：docker exec "
+        },
+        {
+          "title": "【后端面试】RabbitMQ 怎么保证消息不丢? - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2082949576529547632?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 2,
+          "comments": 0,
+          "author": "明尼苏达的微笑",
+          "excerpt": "所以 Publisher Confirm 主要解决：\nRabbitMQ 到底有没有收到生产者发送的消息？\n2. RabbitMQ 自己挂了：持久化\n如果消息只放在内存里，RabbitMQ 服务器突然宕机：\n内存中的消息就可能消失。\n因此可以"
+        },
+        {
+          "title": "RabbitMQ、Kafka、RocketMQ 三选一?这篇把消息队列选型彻底讲透了 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2088633794764992989?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 2,
+          "comments": 0,
+          "author": "Li鱼鱼",
+          "excerpt": "1.生产端确认机制：RabbitMQ 的 Confirm 回调、Kafka 的 acks=all、RocketMQ 的同步发送，确保消息真的到了 Broker。\n2.Broker 持久化 + 多副本：Kafka 多副本同步、RocketMQ"
+        },
+        {
+          "title": "RabbitMQ:全面知识点汇总与实践指南 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2071553832702818299?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 1,
+          "comments": 0,
+          "author": "知乎用户uz7Tox",
+          "excerpt": "设置阈值告警：当 Ready 消息数超过特定值（如 10,000 条）或消费速率持续低于生产速率时，立即触发告警通知开发人员。\n‌生产者限流保护‌\n在生产者端引入限流机制（如令牌桶算法），控制消息发送速率。\n开启生产者确认模式（Confir"
+        },
+        {
+          "title": "【消息队列-9】RabbitMQ-持久化 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2094389941308486904?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 0,
+          "comments": 0,
+          "author": "冰河",
+          "excerpt": "* Publish a message\n * @see com.rabbitmq.client.AMQP.Basic.Publish\n * @param exchange the exchange to publish the messag"
+        },
+        {
+          "title": "面试官拷打:RabbitMQ 如何保证消息不丢失?我只回答出消费端 ACK,被拒了... - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2040454614584136781?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 0,
+          "comments": 0,
+          "author": "犬小哈",
+          "excerpt": "面试高频追问\n1.追问一：开启 Confirm 机制对性能影响有多大？同步确认模式下，每条消息都要等 Broker 回复，吞吐量可能降低 5-10 倍。建议使用异步确认（confirm-type: correlated），批量发送后通过回调"
+        }
+      ]
+    },
+    {
+      "query": "RabbitMQ 生产者 confirm 机制 原理",
+      "items": [
+        {
+          "title": "mq消息积压中,突然mq挂了,或者mysql挂了,或者两个都挂了怎么处理? - 知乎",
+          "url": "https://www.zhihu.com/question/475985829/answer/2193034297?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 134,
+          "comments": 13,
+          "author": "互联网科技小于哥",
+          "excerpt": "我们这篇文章讨论一下，如何保障订单服务把消息成功投递给MQ中间件，以RabbitMQ举例。\nPS:\n如果是RocketMQ到底该如何保证消息幂性？如何保证消息不被重复消费？参考： zhuanlan.zhihu.com/p/40...\n分析问"
+        },
+        {
+          "title": "横贯八方揭秘RabbitMQ、RocketMQ、Kafka 的核心原理(建议收藏) - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/553837179?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 86,
+          "comments": 2,
+          "author": "敲代码的程序汪",
+          "excerpt": "今天我们通过一篇文章来认识一下常见消息队列RabbitMQ、RocketMQ、Kafka。\nRabbitMQ\nRabbitMQ各组件的功能\n・Broker ：一个RabbitMQ实例就是一个Broker\n・Virtual Host ：虚拟主"
+        },
+        {
+          "title": "90%的Java程序员,都扛不住这波消息中间件的面试四连炮! - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/72728396?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 70,
+          "comments": 3,
+          "author": "慕课网",
+          "excerpt": "但是使用了MQ之后，A系统发送完消息就完事了，认为成功了。而刚好C系统写数据库的时候失败了，但是A认为C已经成功了？这样一来数据就不一致了。\n通过分析引入MQ的优缺点之后，就明白了使用MQ有很多优点，但是会发现它带来的缺点又会需要你做各种额"
+        },
+        {
+          "title": "『假如我是面试官』RabbitMQ我会这样问! - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/382584036?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 40,
+          "comments": 0,
+          "author": "Java旅途",
+          "excerpt": "分别是\n1.消息生产者没有成功将消息发送到MQ导致消息丢失\n2.交换机未路由到消息队列导致消息丢失\n3.消息在MQ中时，MQ发生宕机导致消息丢失\n4.消费者消费消息时出现异常导致消息丢失\n针对上面提到的四种情况，分别进行处理\n1.amqp协"
+        },
+        {
+          "title": "RabbitMQ实战(三)-高级特性 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/72193576?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 11,
+          "comments": 0,
+          "author": "慕课网",
+          "excerpt": "・优势实现简单\n・弊端高并发下有数据库写入的性能瓶颈\n・解决方案根据ID进行分库分表算法路由\n小结\n首先我们需要根据消息生成一个全局唯一ID，然后还需要加上一个指纹码。这个指纹码它并不一定是系统去生成的，而是一些外部的规则或者内部的业务规则"
+        },
+        {
+          "title": "分布式消息队列-RabbitMQ 面试题汇总 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2011810030740054850?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 5,
+          "comments": 0,
+          "author": "IT二叔",
+          "excerpt": "・消息被拒绝（NACK/Reject）且未要求重新入队\n・队列达到最大长度或消息TTL过期\n・队列被删除或消息被拒绝次数超过限制\n12. 消息TTL过期后如何处理？\n・若队列设置了死信交换器（DLX），消息过期后转发到DLQ\n・若未设置DL"
+        },
+        {
+          "title": "面试官拷打:RabbitMQ 如何保证消息不丢失?我只回答出消费端 ACK,被拒了... - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2040454614584136781?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 0,
+          "comments": 0,
+          "author": "犬小哈",
+          "excerpt": "面试高频追问\n1.追问一：开启 Confirm 机制对性能影响有多大？同步确认模式下，每条消息都要等 Broker 回复，吞吐量可能降低 5-10 倍。建议使用异步确认（confirm-type: correlated），批量发送后通过回调"
+        },
+        {
+          "title": "【消息队列-10】RabbitMQ-消息确认机制 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2094390034908582068?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 0,
+          "comments": 0,
+          "author": "冰河",
+          "excerpt": "RabbitMQ 的消息确认有两种：\n・对生产者发送消息的确认：发送消息时，由于网络等原因可能导致消息发送失败。所以，RabbitMQ 必须有机制确保消息能准确到达 MQ，如果不能到达，必须反馈给生产端进行重发。\n・对消费者消费消息的确认："
+        }
+      ]
+    }
+  ],
+  "模块四·高可用": [
+    {
+      "query": "RabbitMQ 集群 镜像队列 高可用",
+      "items": [
+        {
+          "title": "分布式消息队列-RabbitMQ 面试题汇总 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2011810030740054850?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 5,
+          "comments": 0,
+          "author": "IT二叔",
+          "excerpt": "5. RabbitMQ支持哪些Exchange类型？各自路由规则是什么？\n类型\t路由规则\nDirect Exchange\t根据消息的路由键精确匹配队列的绑定键\nTopic Exchange\t支持通配符匹配（*匹配单个词，#匹配多个词）\nFa"
+        },
+        {
+          "title": "消息中间件:主流技术选型报告 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2031857497217165290?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 4,
+          "comments": 0,
+          "author": "xnliu",
+          "excerpt": "RabbitMQ 由 Rabbit Technologies（后被 VMware/Pivotal/Broadcom 收购）于 2007 年开源，基于 Erlang/OTP 构建，是实现 AMQP 0-9-1 协议最广泛使用的消息代理。以其灵"
+        },
+        {
+          "title": "Java 消息中间件 - RabbitMQ 全解(保姆级 2026) - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/1992553134896219806?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 3,
+          "comments": 1,
+          "author": "后端开发者",
+          "excerpt": " 从“零”到“高可用集群 + 黑科技”一步一图一命令，所有代码基于 Spring Boot 3.2 + RabbitMQ 3.12 实测可拷走。\n阶段 0：学前 3 问——RabbitMQ 能干嘛？\n场景\t一句话\n异步解耦\t订单创建后 50"
+        },
+        {
+          "title": "消息队列:ActiveMQ、Redis&RabbitMQ、MetaQ、RocketMQ! - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2077414653915935896?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 2,
+          "comments": 0,
+          "author": "CRUD",
+          "excerpt": "1.酒店信息服务发送酒店信息到Redis集群A/B;\n2.Storm的spout组件从Redis集群A/B获取数据, 获取成功后，发送tuple消息给Bolt组件;\n3.Bolt组件收到消息后，通过运营配置的规则对数据进行清洗;\n4.最后S"
+        },
+        {
+          "title": "Spring Schedule + ShedLock + RabbitMQ 生产级落地方案 - 云楼(中国) - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2049255121326961207?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 2,
+          "comments": 0,
+          "author": "javaeer",
+          "excerpt": "@Bean\npublic MeterRegistryCustomizer<MeterRegistry> metricsCommonTags() {\n    return registry -> registry.config().commo"
+        },
+        {
+          "title": "RabbitMQ:全面知识点汇总与实践指南 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2071553832702818299?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 1,
+          "comments": 0,
+          "author": "知乎用户uz7Tox",
+          "excerpt": "交换器（Exchange）和路由键（Routing Key）是消息传递系统的核心组件，它们共同决定了消息如何从生产者传递到正确的队列。\n消息提供方生产消息，根据预定规则，路由至匹配的一个或多个队列。\n消息创建时设定路由键，消息发布到交换器时"
+        },
+        {
+          "title": "【消息队列-13】RabbitMQ-可靠性分析 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2094390301716640206?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 0,
+          "comments": 0,
+          "author": "冰河",
+          "excerpt": "首先是持久化。持久化可以提高队列的可靠性，以防在异常情况（重启、关闭、宕机等）下的数据丢失。队列的持久化是通过在声明队列时将 durable 参数置为 true 实现的，如果队列不设置持久化，那么在 RabbitMQ 服务重启之后，相关队列"
+        },
+        {
+          "title": "运维开发宝典054-消息队列集群2 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2059935448059983575?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 0,
+          "comments": 0,
+          "author": "云计算磊哥",
+          "excerpt": "属性\t描述\t默认值\nlisteners\t要监听 AMQP 0-9-1 and AMQP 1.0 的端口\tlisteners.tcp.default = 5672\nnum_acceptors.tcp\t接受tcp连接的erlang 进程数\tnu"
+        }
+      ]
+    },
+    {
+      "query": "RabbitMQ 普通集群 镜像集群 区别",
+      "items": [
+        {
+          "title": "面试必看:RabbitMQ 高频考点 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/700254526?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 9,
+          "comments": 0,
+          "author": "KimFu",
+          "excerpt": "4.3.2 举例\n1.消费者拿到这个消息做数据库的 insert 操作。给这个消息做一个唯一主键，那么就算出现重复消费的情况，就会导致主键冲突，避免数据库出现脏数据。\n2.拿到消息后如果做的是 redis 的 set 操作就不用解决了，因为"
+        },
+        {
+          "title": "消息中间件:主流技术选型报告 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2031857497217165290?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 4,
+          "comments": 0,
+          "author": "xnliu",
+          "excerpt": "业务场景\t首选\t备选\t理由\n金融核心交易 / 合规审计\tIBM MQ\t—\t强一致事务、XA 支持、丰富的审计功能\n企业遗留系统集成\tIBM MQ\tRabbitMQ\t跨平台协议适配、大型机互联\n互联网微服务异步任务\tRabbitMQ\tKafk"
+        },
+        {
+          "title": "RabbitMQ:全面知识点汇总与实践指南 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2071553832702818299?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 1,
+          "comments": 0,
+          "author": "知乎用户uz7Tox",
+          "excerpt": "1 RabbitMQ消息丢失的三种情况\n第一种：生产者弄丢了数据。生产者将数据发送到 RabbitMQ 的时候，可能数据就在半路给搞丢了，因为网络问题啥的，都有可能。\n第二种：RabbitMQ 弄丢了数据。MQ还没有持久化自己挂了\n第三种："
+        },
+        {
+          "title": "【Spring开发】SpringCloud服务端高级框架第6篇:RabbitMQ部署指南,1.单机部署【附代码文档】 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/1947283203862794325?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 1,
+          "comments": 0,
+          "author": "小帅说技术",
+          "excerpt": "\n\n 教程全知识点简介：微服务保护、服务异步通信、消息中间件部署、分布式事务、搜索引擎、缓存、数据同步以及相关组件的安装配置等技术要点。在微服务保护方面，介绍了 Sentinel 的基础知识，包括雪崩问题、超时处理、舱壁模式、断路器机制，以"
+        },
+        {
+          "title": "【Spring开发】SpringCloud服务端高级框架第5篇:2.死信交换机【附代码文档】 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/1946692838562703053?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 1,
+          "comments": 0,
+          "author": "小帅说技术",
+          "excerpt": "@Test\npublicvoidtestTTLQueue(){\n// 创建消息\nStringmessage=\"hello, ttl queue\";\n// 消息ID，需要封装到CorrelationData中\nCorrelationDa\n\n#"
+        },
+        {
+          "title": "运维开发宝典054-消息队列集群2 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2059935448059983575?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 0,
+          "comments": 0,
+          "author": "云计算磊哥",
+          "excerpt": "普通模式下，以两个节点（rabbit01、rabbit02）为例来进行说明。对于Queue来说，消息实体只存在于其中一个节点rabbit01（或者rabbit02），rabbit01和rabbit02两个节点仅有相同的元数据，即队列的结构。"
+        },
+        {
+          "title": "面试官拷打:RabbitMQ 如何保证消息不丢失?我只回答出消费端 ACK,被拒了... - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2040454614584136781?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 0,
+          "comments": 0,
+          "author": "犬小哈",
+          "excerpt": "在线 Java 面试刷题（已更新239题，图文并茂）： quanxiaoha.com/java-int...\n面试考察点\n1.全局视角：面试官不仅仅是想知道你听过 \"消息不丢失\" 这个概念，更是想知道你是否具备全链路思维——消息从生产到消费"
+        },
+        {
+          "title": "【RabbitMQ】一、RabbitMQ总结 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/664141746?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 0,
+          "comments": 0,
+          "author": "猪蹄花",
+          "excerpt": "延迟队列，即消息进入队列后不立即消费，而是等待指定时间后才消费。\n需求\t实现方式\n1. 下单后10分钟未支付，订单取消并回滚库存。 2. 新用户注册成功7天后，发送短信问候。\t1. 定时器 2. 延迟队列(RabbitMQ并未提供延迟队列功"
+        }
+      ]
+    }
+  ],
+  "模块五·延迟消息与死信队列": [
+    {
+      "query": "RabbitMQ 死信队列 TTL 延迟消息",
+      "items": [
+        {
+          "title": "面试官:如何在 Kafka 中实现延迟消息? - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/1987891075516490860?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 51,
+          "comments": 5,
+          "author": "IT杨秀才",
+          "excerpt": "当你把消息发给这个 Exchange 时，它并不会像普通交换机那样，查路由表、找队列、投递消息。相反，它会把消息“扣留”下来。它利用了 Erlang 语言内置的一个名为 Mnesia 的数据库。\n这里需要稍微展开一下 Mnesia 的机制："
+        },
+        {
+          "title": "分布式消息队列-RabbitMQ 面试题汇总 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2011810030740054850?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 5,
+          "comments": 0,
+          "author": "IT二叔",
+          "excerpt": "properties = pika.BasicProperties(expiration=\"60000\")  # 60秒\n・队列设置TTL：\nrabbitmqctl set_policy TTL \"^ttl-queue$\" '{\"messa"
+        },
+        {
+          "title": "RabbitMQ 从入门到实战:三天掌握消息队列核心与应用 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2064666103977193853?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 2,
+          "comments": 0,
+          "author": "Zguigo",
+          "excerpt": "消息在 normal_queue 里\"死了\"，会自动转到 dead_queue。\n2. 延迟队列\n场景： 用户下单后30分钟未支付，自动取消订单。\nRabbitMQ 原生没有延迟队列，用 TTL + 死信队列 实现：\n生产者 → 发送带TT"
+        },
+        {
+          "title": "订单超时自动关闭,RabbitMQ死信队列与延迟队列实战 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2077531965939512367?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 1,
+          "comments": 0,
+          "author": "会编程的吕洞宾",
+          "excerpt": "怎么跑通验证\n1.docker run -d --name rabbitmq -p 5672:5672 -p 15672:15672 rabbitmq:3.13-management 起 RabbitMQ。\n2.启动 Spring Boot"
+        },
+        {
+          "title": "【消息队列-12】RabbitMQ-高级应用 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2094390210339533171?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 1,
+          "comments": 0,
+          "author": "冰河",
+          "excerpt": "另外，对于多消费者场景，RabbitMQ 3.8 引入了单活跃消费者（Single Active Consumer，SAC），经典队列与仲裁队列均支持：声明队列时将 x-single-active-consumer 参数设置为 true，同"
+        },
+        {
+          "title": "RabbitMQ 在 Spring Boot 中的完整使用 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2086385649448399927?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 1,
+          "comments": 0,
+          "author": "浩瀚星空",
+          "excerpt": "为什么三者都要声明成 @Bean：Spring Boot 自动配置的 RabbitAdmin 会在启动时扫描容器中所有实现了 Declarable 接口的 bean，并把它们声明到 broker 上。Exchange、Queue、Bindi"
+        },
+        {
+          "title": "订单超时自动关闭,7 种方案到底怎么选? - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2108914753951228278?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 0,
+          "comments": 0,
+          "author": "Li鱼鱼",
+          "excerpt": "但它是为框架内部设计的。精度受格子大小限制，实现也复杂，round、任务取消、指针空转这些细节都得自己处理，而且一样重启丢数据。业务系统里想用它，先问问自己有没有必要。一般来说，答案是没有。\n6. RocketMQ 延迟消息\n消息发到 Br"
+        },
+        {
+          "title": "RabbitMQ消息可靠性:发送确认、消费者ACK与SpringAMQP实战 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2066551010026435218?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 0,
+          "comments": 0,
+          "author": "知乎用户宁",
+          "excerpt": "@RabbitListener(queues = \"order.queue\")\npublic void handleOrder(OrderMsg msg, Message message) {\n    String msgId = mess"
+        }
+      ]
+    },
+    {
+      "query": "RabbitMQ 延迟队列 插件 队头阻塞",
+      "items": [
+        {
+          "title": "RabbitMQ 延迟队列的三种实现方案 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2085368505474589174?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 2,
+          "comments": 0,
+          "author": "代码包子",
+          "excerpt": "引子：一个真实需求\n假设你在做外卖平台。用户下单后，如果 15 分钟内没有支付，订单要自动取消。\n这个需求的核心是：一条消息发出后，不要立刻被消费，而是等 15 分钟再被处理。\n这就是延迟队列。\nRabbitMQ 本身没有\"延迟队列\"这个队"
+        },
+        {
+          "title": "订单超时自动关闭,RabbitMQ死信队列与延迟队列实战 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2077531965939512367?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 1,
+          "comments": 0,
+          "author": "会编程的吕洞宾",
+          "excerpt": "怎么跑通验证\n1.docker run -d --name rabbitmq -p 5672:5672 -p 15672:15672 rabbitmq:3.13-management 起 RabbitMQ。\n2.启动 Spring Boot"
+        },
+        {
+          "title": "订单超时自动关闭,7 种方案到底怎么选? - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2108914753951228278?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 0,
+          "comments": 0,
+          "author": "Li鱼鱼",
+          "excerpt": "但它是为框架内部设计的。精度受格子大小限制，实现也复杂，round、任务取消、指针空转这些细节都得自己处理，而且一样重启丢数据。业务系统里想用它，先问问自己有没有必要。一般来说，答案是没有。\n6. RocketMQ 延迟消息\n消息发到 Br"
+        },
+        {
+          "title": "面试官:谈谈RabbitMQ的队头阻塞问题? - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/24573977277?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 0,
+          "comments": 0,
+          "author": "磊哥聊编程",
+          "excerpt": "@RabbitListener(queues = \"dlx.queue\")\npublic void handleDelayedMessage(String message) {\nSystem.out.println(\"处理延迟消息: \" +"
+        },
+        {
+          "title": "闲鱼二面:订单 30 分钟未支付自动取消,RabbitMQ 怎么实现?我支支吾吾,没答上来... - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2052068570474066708?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 0,
+          "comments": 0,
+          "author": "犬小哈",
+          "excerpt": "三、延迟消息插件方案（推荐）\nRabbitMQ 官方提供了一个插件rabbitmq_delayed_message_exchange，让 Exchange 直接支持延迟投递，从根本上解决了队头阻塞问题。\nimg\n原理：消息发送到delaye"
+        },
+        {
+          "title": "盘点订单超时关闭的几种方案,看看你了解多少? - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/679283455?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 0,
+          "comments": 0,
+          "author": "浅梦",
+          "excerpt": "我相信绝大多数的开发者，第一时间想到的比较简单的到期关闭实现方式就是定时任务。原因也很简单，就是非常容易上手。实现原理就是通过调度平台根据设置的时间表达式(cron表达式)周期性的执行任务，扫描所有符合条件(到期)的数据记录，执行后续的业务"
+        },
+        {
+          "title": "java面经2 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/1904585397104785342?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 0,
+          "comments": 0,
+          "author": "Zimrath",
+          "excerpt": "1. 技术实现\n• 延迟队列机制：采用RabbitMQ的x-delayed-message插件，创建自定义交换器order.delay.exchange，类型为x-delayed-message，并设置x-delayed-type为dire"
+        },
+        {
+          "title": "RabbitMQ实现延迟队列的方式 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/537009849?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 0,
+          "comments": 0,
+          "author": "不秃头的码农",
+          "excerpt": "我们可以看到第二项,给队列设置TTL或者给消息设置TTL.一旦过期，则投递到死信队列，我们只要消费死信队列即可完成延迟队列业务的需求.\n3.RabbitMQ消息设置TTL+死信队列\n与上面设置队列TTL类似，我们可以单独给消息设置TTL.有"
+        }
+      ]
+    }
+  ],
+  "模块六·幂等限流与事务": [
+    {
+      "query": "RabbitMQ 重复消费 幂等 防重",
+      "items": [
+        {
+          "title": "什么是幂等?如何解决幂等性问题? - 知乎",
+          "url": "https://www.zhihu.com/question/534651475/answer/2023012771990704617?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 55,
+          "comments": 8,
+          "author": "SamDeepThinking",
+          "excerpt": "幂等不等于去重，去重只是幂等的一种实现方式。\n为什么需要幂等\n在单机系统里，一个方法调用要么成功要么失败，不存在中间状态。调用方能明确知道结果，不需要重试，幂等问题不太突出。\n分布式系统不一样。服务之间通过网络通信，网络引入了第三种状态：超"
+        },
+        {
+          "title": "【后端面试】RabbitMQ 怎么保证消息不丢? - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2082949576529547632?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 2,
+          "comments": 0,
+          "author": "明尼苏达的微笑",
+          "excerpt": "所以 Publisher Confirm 主要解决：\nRabbitMQ 到底有没有收到生产者发送的消息？\n2. RabbitMQ 自己挂了：持久化\n如果消息只放在内存里，RabbitMQ 服务器突然宕机：\n内存中的消息就可能消失。\n因此可以"
+        },
+        {
+          "title": "消息队列面试有哪些常见问题? - 知乎",
+          "url": "https://www.zhihu.com/question/570487913/answer/2036412466809279183?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 2,
+          "comments": 0,
+          "author": "IT杨秀才",
+          "excerpt": "参考回答：\n消息队列主要参考了观察者模式和发布-订阅模式。这两种模式思路类似但有区别。观察者模式是主题和观察者之间直接通信，属于一对多的关系，主题发布消息时会遍历观察者列表逐一通知。而发布-订阅模式多了一个中间层，也就是发布订阅中心，发布者"
+        },
+        {
+          "title": "百度面试官:RabbitMQ 如何防止重复消费?5种解决方案,你知道几个? - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2042009555714979581?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 2,
+          "comments": 0,
+          "author": "犬小哈",
+          "excerpt": "在线 Java 面试刷题（已更新241题，图文并茂）： quanxiaoha.com/java-int...\n面试考察点\n1.问题溯源：面试官不仅仅是想知道怎么防重复，更是想确认你是否清楚重复消费是怎么产生的（网络抖动、消费者重启、ACK "
+        },
+        {
+          "title": "消息重复消费怎么保证幂等?先查后写多发 17 万积分,防重表还会死锁 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2111878083733086609?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 1,
+          "comments": 1,
+          "author": "AIKS",
+          "excerpt": " JDK 17 + MySQL 8.2 + Redis 7.2.6 模拟 1000 条消息各投递 3 次、16 个线程消费：先查后写在重复消息并发到达时多加了 17～19 万积分；Redis SETNX 先占坑在 5% 中途失败时丢了 43"
+        },
+        {
+          "title": "RabbitMQ 五种工作模型详解:从一条消息的去向,到实际业务中的选型 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2109240384870269932?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 1,
+          "comments": 0,
+          "author": "懒惰的毛先生",
+          "excerpt": "七、一张表，把五种模型放在一起\n模型\t常用交换机\t关键关系\t优先解决的问题\n简单模式\t默认交换机\t一个队列，一个消费者\t跑通基础异步流程\n工作队列\t默认或自定义交换机\t一个队列，多个竞争消费者\t多个实例分担任务\n发布/订阅\tfanout\t多"
+        },
+        {
+          "title": "【后端面试】MQ 如何保证消息不重复消费? - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2082952416866191272?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 1,
+          "comments": 0,
+          "author": "明尼苏达的微笑",
+          "excerpt": "RabbitMQ 没收到 ACK，就不知道消费者到底有没有处理成功。\n于是它会重新投递：\n于是同一条消息可能被消费两次。\n这里有一个很关键的逻辑：\n如果 RabbitMQ 在没收到 ACK 时直接删除消息，可能导致消息丢失；如果重新投递，则"
+        },
+        {
+          "title": "消息队列批量收发消息,请避开这 5 个坑! - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2105333189480861858?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 0,
+          "comments": 0,
+          "author": "CRUD",
+          "excerpt": "无论是生产者做批量发送，还是消费者做批量处理，都需要考虑使用批量消息的业务场景，避免踩坑。下面看一下批量操作可能会遇到哪些坑。\n批量大小\n当生产者采用批量发送的方式来提高发送性能时，一定要考虑发送消息的批量大小。下面是 RocketMQ 批"
+        }
+      ]
+    },
+    {
+      "query": "RabbitMQ 限流 basicQos prefetch",
+      "items": [
+        {
+          "title": "分布式消息队列-RabbitMQ 面试题汇总 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2011810030740054850?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 5,
+          "comments": 0,
+          "author": "IT二叔",
+          "excerpt": "14. RabbitMQ的权限控制模型是怎样的？\n・用户权限：通过rabbitmqctl set_permissions配置用户对VHost的权限（配置、写入、读取）\n・权限粒度：\n ・configure：声明/删除交换器、队列、绑定\n ・"
+        },
+        {
+          "title": "消息队列-RabbitMQ - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/702050176?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 2,
+          "comments": 0,
+          "author": "小齐coding",
+          "excerpt": "import com.rabbitmq.client.Channel;\nimport com.rabbitmq.client.Connection;\nimport com.rabbitmq.client.ConnectionFactory;"
+        },
+        {
+          "title": "【消息队列-12】RabbitMQ-高级应用 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2094390210339533171?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 1,
+          "comments": 0,
+          "author": "冰河",
+          "excerpt": "1 消费限流\n假设一个场景：RabbitMQ 服务器积压了上万条未处理的消息，我们随便打开一个消费者客户端，会出现这样的情况：巨量的消息瞬间全部推送过来，但是我们单个客户端无法同时处理这么多数据，当消息数量激增的时候很有可能造成资源耗尽，导"
+        },
+        {
+          "title": "RabbitMQ 五种工作模型详解:从一条消息的去向,到实际业务中的选型 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2109240384870269932?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 1,
+          "comments": 0,
+          "author": "懒惰的毛先生",
+          "excerpt": "RabbitMQ 五种工作模型详解：从一条消息的去向，到实际业务中的选型\n很多人第一次学习 RabbitMQ，都会记住五个名字：简单模式、工作队列、发布/订阅、路由模式、主题模式。\n但真正写业务时，问题往往不是“名字记不住”，而是：\n・给一"
+        },
+        {
+          "title": "asp.net core 怎么实现 RabbitMQ 消息限流 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2108922352083940565?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 0,
+          "comments": 0,
+          "author": "懒惰的毛先生",
+          "excerpt": "在  http://http://ASP.NEThttp://http://ASP.NET Core 中实现 RabbitMQ 的消息限流，通常需要根据限流发生在消费端还是发布端，以及是控制并发数还是控制速率来分场景选择方案。下面从核心机制"
+        },
+        {
+          "title": "面试官:RabbitMQ 如何实现消费端限流? - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2051602811155228387?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 0,
+          "comments": 0,
+          "author": "犬小哈",
+          "excerpt": "在线 Java 面试刷题（已更新241题，图文并茂）： quanxiaoha.com/java-int...\n面试考察点\n1.QoS 机制：知不知道basic.qos和prefetchCount是什么，怎么控制消费端的消息推送速率。\n2.手"
+        },
+        {
+          "title": "RabbitMQ.D1:安装、使用及示例 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/1916799285401453869?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 0,
+          "comments": 0,
+          "author": "同舟共季",
+          "excerpt": "这一队列声明的更改需要同时应用到生产者和消费者代码中。\n现在我们可以确信，即使 RabbitMQ 重启，task_queue 队列也不会丢失。接下来，我们需要将消息标记为持久化，方法是设置 MessageProperties（它实现了 Ba"
+        },
+        {
+          "title": "【消息队列-8】RabbitMQ-安装与配置 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2094389844537500743?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 0,
+          "comments": 0,
+          "author": "冰河",
+          "excerpt": "除了关注消息能否正确路由外，生产环境还建议启用发布者确认机制（Publisher Confirms）：在信道中调用 channel.confirmSelect() 开启后，Broker 在成功接收并处理消息（对持久化消息而言是指已写入磁盘）"
+        }
+      ]
+    },
+    {
+      "query": "RabbitMQ 事务机制 txSelect",
+      "items": [
+        {
+          "title": "面试官:消息队列这些我必问! - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/140885460?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 237,
+          "comments": 4,
+          "author": "动力节点java培训机构",
+          "excerpt": "・生产者写消息的过程中，消息都没有到 rabbitmq，在网络传输过程中就丢了。或者消息到了 rabbitmq，但是人家内部出错了没保存下来。\n・RabbitMQ 接收到消息之后先暂存在主机的内存里，结果消费者还没来得及消费，RabbitM"
+        },
+        {
+          "title": "90%的Java程序员,都扛不住这波消息中间件的面试四连炮! - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/72728396?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 70,
+          "comments": 3,
+          "author": "慕课网",
+          "excerpt": "本来我的系统通过接口调用一下就能完事的，但是加入一个MQ之后，需要考虑消息重复消费、消息丢失、甚至消息顺序性的问题\n为了解决这些问题，又需要引入很多复杂的机制，这样一来是不是系统的复杂度提高了。\n数据一致性问题\n本来好好的，A系统调用BC系"
+        },
+        {
+          "title": "十年经验的.NET开发工程师2022面试笔记 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/593961145?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 19,
+          "comments": 0,
+          "author": "翔星",
+          "excerpt": "4.消费者确认收到的消息,ack。\n5.RabbitMq从队列中删除已经确定的消息。\n6.关闭信道。\n7.关闭连接。\n16.交换器无法根据自身类型和路由键找到符合条件队列时，有哪些处理？\nmandatory：true返回消息给生产者。\nma"
+        },
+        {
+          "title": "分布式消息队列-RabbitMQ 面试题汇总 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2011810030740054850?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 5,
+          "comments": 0,
+          "author": "IT二叔",
+          "excerpt": "・消息被拒绝（NACK/Reject）且未要求重新入队\n・队列达到最大长度或消息TTL过期\n・队列被删除或消息被拒绝次数超过限制\n12. 消息TTL过期后如何处理？\n・若队列设置了死信交换器（DLX），消息过期后转发到DLQ\n・若未设置DL"
+        },
+        {
+          "title": "RabbitMQ:全面知识点汇总与实践指南 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2071553832702818299?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 1,
+          "comments": 0,
+          "author": "知乎用户uz7Tox",
+          "excerpt": "磁盘与内存节点：至少保留 1-2 个磁盘节点用于持久化元数据，内存节点可提升性能。\n仲裁队列限制：不支持消息 TTL、队列长度限制、优先级队列、延迟队列（需使用延迟消息插件）。\n网络分区处理：务必配置 cluster_partition_h"
+        },
+        {
+          "title": "RabbitMQ如何保证消息的可靠性投递与消费? - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/521662827?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 1,
+          "comments": 1,
+          "author": "Java架构成长之路",
+          "excerpt": "分析完了消息可能发生丢失的几个步骤，接下来就可以针对这几个步骤进行逐个解决，来保证消息不会丢失，也就是消息的可靠性投递与消费。\n1. 保证producer发送消息到RabbitMQ broker的可靠性\n通过上面的分析，我们知道，produ"
+        },
+        {
+          "title": "【消息队列-13】RabbitMQ-可靠性分析 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2094390301716640206?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 0,
+          "comments": 0,
+          "author": "冰河",
+          "excerpt": "阶段1\n消息从生产者发出到达交换器 Exchange，在这个过程中可能会发生各种情况，生产者客户端发送出去之后可能发生网络丢包、网络故障等，造成消息丢失。一般情况下如果不采取措施，生产者无法感知消息是否已经正确无误地发送到交换器中。如果消息"
+        },
+        {
+          "title": "【消息队列-10】RabbitMQ-消息确认机制 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2094390034908582068?utm_medium=openapi_platform&utm_source=b38f6831b176",
+          "votes": 0,
+          "comments": 0,
+          "author": "冰河",
+          "excerpt": "事务的实现主要是对信道（Channel）的设置，涉及三个方法：\n・channel.txSelect() 声明启动事务模式\n・channel.txCommit() 提交事务\n・channel.txRollback() 回滚事务\nimport "
+        }
+      ]
+    }
+  ]
+}

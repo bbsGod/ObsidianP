@@ -1,0 +1,252 @@
+{
+  "数据类型底层": [
+    {
+      "title": "深入浅出Redis:一文掌握Redis底层数据结构与实现原理 - 知乎",
+      "url": "https://zhuanlan.zhihu.com/p/1962833569622765953?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "votes": 9,
+      "author": "爱做梦的程序员"
+    },
+    {
+      "title": "Redis基础和底层原理 - 知乎",
+      "url": "https://zhuanlan.zhihu.com/p/1979629315256776164?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "votes": 6,
+      "author": "sunshine"
+    },
+    {
+      "title": "Java 王者修炼手册【Redis 篇 - 底层数据结构】:吃透 SDS / 快表 / 跳表 / 压缩列表,掌控 Redis 核心存储 - 知乎",
+      "url": "https://zhuanlan.zhihu.com/p/1984182183527719068?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "votes": 1,
+      "author": "DonaldCen"
+    },
+    {
+      "title": "万字长文详细解读redis数据结构 - 知乎",
+      "url": "https://zhuanlan.zhihu.com/p/1926203108821799864?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "votes": 1,
+      "author": "不董的编程之路"
+    },
+    {
+      "title": "Redis能抗住百万并发的秘密 - 知乎",
+      "url": "https://zhuanlan.zhihu.com/p/1949753940682989917?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "votes": 1,
+      "author": "苏三说技术"
+    },
+    {
+      "title": "深入解析Redis高性能底层逻辑:内存存储、单线程模型与I/O多路复用 - 知乎",
+      "url": "https://zhuanlan.zhihu.com/p/2038261197074593748?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "votes": 1,
+      "author": "小筱在线"
+    },
+    {
+      "title": "一条 HSET 为什么突然变慢?|Redis 02:类型案例、底层编码与复杂度速查 - 知乎",
+      "url": "https://zhuanlan.zhihu.com/p/2108140937322959644?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "votes": 0,
+      "author": "技术小代"
+    },
+    {
+      "title": "Redis 核心原理深度解析:从数据结构、IO 模型到持久化机制 - 知乎",
+      "url": "https://zhuanlan.zhihu.com/p/2068484874214826500?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "votes": 0,
+      "author": "小园"
+    }
+  ],
+  "持久化深入": [
+    {
+      "title": "一文搞懂redis - 知乎",
+      "url": "https://zhuanlan.zhihu.com/p/487583440?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "votes": 75,
+      "author": "千问云"
+    },
+    {
+      "title": "Redis两种持久化机制RDB和AOF详解(面试常问,工作常用) - 知乎",
+      "url": "https://zhuanlan.zhihu.com/p/100885432?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "votes": 43,
+      "author": "一瓶小可乐"
+    },
+    {
+      "title": "C++ 服务端主程面试题 - 知乎",
+      "url": "https://zhuanlan.zhihu.com/p/1984925995006968096?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "votes": 29,
+      "author": "郑邦"
+    },
+    {
+      "title": "Redis 的持久化方式 RDB 和  AOF 的区别体现在哪些方面? - 知乎",
+      "url": "https://www.zhihu.com/question/485504576/answer/2019731690675775314?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "votes": 18,
+      "author": "SamDeepThinking"
+    },
+    {
+      "title": "Redis持久化机制 RDB、AOF、混合持久化详解!如何选择? - 知乎",
+      "url": "https://zhuanlan.zhihu.com/p/646362807?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "votes": 11,
+      "author": "JavaGuide"
+    },
+    {
+      "title": "面试官:Redis如何实现持久化的、主从哨兵又是什么? - 知乎",
+      "url": "https://www.zhihu.com/question/592687802/answer/2003902165081666831?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "votes": 7,
+      "author": "小林coding"
+    },
+    {
+      "title": "4.万字详解Redis持久化机制(RDB、AOF) - 知乎",
+      "url": "https://zhuanlan.zhihu.com/p/736006409?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "votes": 6,
+      "author": "听风"
+    },
+    {
+      "title": "Redis持久化怎么选?RDB与AOF一次讲透 - 知乎",
+      "url": "https://zhuanlan.zhihu.com/p/2082183891662779239?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "votes": 1,
+      "author": "会编程的吕洞宾"
+    }
+  ],
+  "缓存三大问题": [
+    {
+      "title": "一文搞懂Redis所有知识点 - 知乎",
+      "url": "https://zhuanlan.zhihu.com/p/1905705426063950725?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "votes": 20,
+      "author": "Joey"
+    },
+    {
+      "title": "如何简单理解  Redis 的缓存穿透、击穿和雪崩? - 知乎",
+      "url": "https://www.zhihu.com/question/484022509/answer/2064780277533126845?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "votes": 10,
+      "author": "SamDeepThinking"
+    },
+    {
+      "title": "Redis常见面试题(一):Redis使用场景,缓存、分布式锁;缓存穿透、缓存击穿、缓存雪崩;双写一致,Canal,Redis持久化,数据过期策略,数据淘汰策略 - 知乎",
+      "url": "https://zhuanlan.zhihu.com/p/2098101737294934637?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "votes": 4,
+      "author": "程序媛星颖"
+    },
+    {
+      "title": "【分布式-5】缓存穿透、击穿与雪崩 - 知乎",
+      "url": "https://zhuanlan.zhihu.com/p/2100664161709580705?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "votes": 2,
+      "author": "冰河"
+    },
+    {
+      "title": "Redis 进阶:缓存不一致、过期淘汰,和那三个绕不过的坑 - 知乎",
+      "url": "https://zhuanlan.zhihu.com/p/2110678010617713971?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "votes": 1,
+      "author": "DonaldCen"
+    },
+    {
+      "title": "Redis 缓存穿透击穿雪崩三大杀手:一个案例全看懂,附可运行代码 - 知乎",
+      "url": "https://zhuanlan.zhihu.com/p/2077532132558234780?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "votes": 1,
+      "author": "会编程的吕洞宾"
+    },
+    {
+      "title": "redis 如何才能解决缓存击穿,穿透和雪崩问题? - 知乎",
+      "url": "https://www.zhihu.com/question/2052840568242411304/answer/2104649499696173273?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "votes": 1,
+      "author": "kimmking"
+    },
+    {
+      "title": "Redis缓存穿透击穿雪崩实战:别让数据库被打垮 - 知乎",
+      "url": "https://zhuanlan.zhihu.com/p/2082186339462672868?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "votes": 0,
+      "author": "会编程的吕洞宾"
+    }
+  ],
+  "分布式锁深入": [
+    {
+      "title": "【超级详细】一文搞懂redis的所有知识点 - 知乎",
+      "url": "https://zhuanlan.zhihu.com/p/663851226?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "votes": 402,
+      "author": "linux"
+    },
+    {
+      "title": "redis 分布式锁进阶篇 - 知乎",
+      "url": "https://zhuanlan.zhihu.com/p/629247043?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "votes": 115,
+      "author": "小徐先生"
+    },
+    {
+      "title": "分布式锁实现方案研究 - 知乎",
+      "url": "https://zhuanlan.zhihu.com/p/162105779?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "votes": 46,
+      "author": "Young Wang"
+    },
+    {
+      "title": "5.万字详解Redis实现分布式锁 - 知乎",
+      "url": "https://zhuanlan.zhihu.com/p/745274384?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "votes": 16,
+      "author": "听风"
+    },
+    {
+      "title": "Redis常见面试题(二):redis分布式锁、redisson、主从一致性、Redlock红锁;Redis集群、主从复制,哨兵模式,分片集群;Redis为什么这么快,I/O多路复用模型 - 知乎",
+      "url": "https://zhuanlan.zhihu.com/p/2098849427725226221?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "votes": 4,
+      "author": "程序媛星颖"
+    },
+    {
+      "title": "Redis 分布式锁原理与实战总结 - 知乎",
+      "url": "https://zhuanlan.zhihu.com/p/2084317439156810235?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "votes": 2,
+      "author": "CRUD"
+    },
+    {
+      "title": "库存超卖了 47 单:我们的分布式锁,锁了个寂寞 - 知乎",
+      "url": "https://zhuanlan.zhihu.com/p/2079265221957498319?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "votes": 2,
+      "author": "灬遗丿失丨"
+    },
+    {
+      "title": "从零到一:深入浅出分布式锁原理与Spring Boot实战(Redis + ZooKeeper) - 知乎",
+      "url": "https://zhuanlan.zhihu.com/p/2029503512984188084?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "votes": 0,
+      "author": "卷毛的技术笔记"
+    }
+  ],
+  "高可用": [
+    {
+      "title": "38 张图详解 Redis:核心架构、发布订阅机制、9大数据类型底层原理、RDB和AOF 持久化、高可用架构、性能问题排查和调优 - 知乎",
+      "url": "https://zhuanlan.zhihu.com/p/1916135345008935034?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "votes": 36,
+      "author": "東方幽静響"
+    },
+    {
+      "title": "Redis常见面试题(二):redis分布式锁、redisson、主从一致性、Redlock红锁;Redis集群、主从复制,哨兵模式,分片集群;Redis为什么这么快,I/O多路复用模型 - 知乎",
+      "url": "https://zhuanlan.zhihu.com/p/2098849427725226221?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "votes": 4,
+      "author": "程序媛星颖"
+    },
+    {
+      "title": "【Redis】探秘Sentinel(哨兵模式) - 知乎",
+      "url": "https://zhuanlan.zhihu.com/p/1919434403811132972?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "votes": 4,
+      "author": "程序猿AF"
+    },
+    {
+      "title": "深入浅出 Redis 高可用:哨兵机制 - 知乎",
+      "url": "https://zhuanlan.zhihu.com/p/2070624101065025331?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "votes": 1,
+      "author": "CRUD"
+    },
+    {
+      "title": "一文搞懂Redis架构、高可用 - 知乎",
+      "url": "https://zhuanlan.zhihu.com/p/2076764847497293879?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "votes": 1,
+      "author": "小颜"
+    },
+    {
+      "title": "Redis高可用架构全解:主从复制、哨兵、切片集群核心原理 - 知乎",
+      "url": "https://zhuanlan.zhihu.com/p/2068807577287374559?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "votes": 1,
+      "author": "小园"
+    },
+    {
+      "title": "Redis Sentinel 哨兵模式:实现高可用自主切换 - 知乎",
+      "url": "https://zhuanlan.zhihu.com/p/2025294704829378722?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "votes": 1,
+      "author": "老王技术栈"
+    },
+    {
+      "title": "Redis学习笔记:哨兵集群实战,自动故障转移与高可用架构完整指南 - 知乎",
+      "url": "https://zhuanlan.zhihu.com/p/2069543255738430779?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "votes": 0,
+      "author": "浩瀚星空"
+    }
+  ]
+}
